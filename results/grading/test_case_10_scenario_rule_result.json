@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "code-reviewer",
+    "version": "0.1.0"
+  },
+  "generated_at": "2026-08-28T10:29:33+08:00",
+  "scenario": "grading",
+  "target": {
+    "path": "code_review_testcases/test_case_10_scenario_rule.py",
+    "language": "python",
+    "total_lines": 22,
+    "sha256": "ae6e05aecfe673905630c56c22e1a663798d8f7bf47c787bafbd865105f5911a",
+    "parse_status": "ok",
+    "channels": [
+      "raw",
+      "token",
+      "ast"
+    ]
+  },
+  "summary": {
+    "total": 1,
+    "by_severity": {
+      "error": 0,
+      "warning": 1,
+      "info": 0
+    },
+    "by_rule": {
+      "scenario-rule": 1
+    }
+  },
+  "issues": [
+    {
+      "rule": "scenario-rule",
+      "category": "特定场景",
+      "severity": "warning",
+      "line": 9,
+      "column": 1,
+      "end_line": null,
+      "end_column": null,
+      "symbol": "calculate_result",
+      "message": "批改场景下，评分相关函数应以 score_ 或 grade_ 开头",
+      "suggestion": "将 `calculate_result` 重命名为以 `score_` 或 `grade_` 开头的形式，例如 `score_calculate_result`",
+      "snippet": "def calculate_result(answer, reference):  # 第7行：批改场景应命名为 score_* 或 grade_*",
+      "detector": "ast",
+      "confidence": "high",
+      "sub_rule": "function_name_prefix"
+    }
+  ],
+  "tool_errors": [],
+  "skipped_rules": [
+    {
+      "rule": "unbalanced-bracket",
+      "reason": "channel_unavailable",
+      "required": [
+        "errinfo"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "ast"
+      ]
+    },
+    {
+      "rule": "syntax-error",
+      "reason": "channel_unavailable",
+      "required": [
+        "errinfo"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "ast"
+      ]
+    }
+  ]
+}

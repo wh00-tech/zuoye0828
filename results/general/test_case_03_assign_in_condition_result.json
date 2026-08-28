@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "code-reviewer",
+    "version": "0.1.0"
+  },
+  "generated_at": "2026-08-28T10:29:32+08:00",
+  "scenario": "general",
+  "target": {
+    "path": "code_review_testcases/test_case_03_assign_in_condition.py",
+    "language": "python",
+    "total_lines": 18,
+    "sha256": "00652c8f6b0b249bfe3a54bd107a50ff44ad7959cc78317452f2871296d9935f",
+    "parse_status": "syntax_error",
+    "channels": [
+      "raw",
+      "token",
+      "errinfo"
+    ]
+  },
+  "summary": {
+    "total": 1,
+    "by_severity": {
+      "error": 1,
+      "warning": 0,
+      "info": 0
+    },
+    "by_rule": {
+      "assign-in-condition": 1
+    }
+  },
+  "issues": [
+    {
+      "rule": "assign-in-condition",
+      "category": "语法严重错误",
+      "severity": "error",
+      "line": 11,
+      "column": 16,
+      "end_line": 11,
+      "end_column": 17,
+      "symbol": null,
+      "message": "条件判断中疑似误用赋值运算符 `=`，应为 `==`",
+      "suggestion": "比较相等应使用 `==`；若确需在条件中赋值并使用其值，请改用海象运算符 `:=`",
+      "snippet": "    if user_id = 100:  # 第9行：应为 ==",
+      "detector": "token",
+      "confidence": "high"
+    }
+  ],
+  "tool_errors": [],
+  "skipped_rules": [
+    {
+      "rule": "undefined-variable",
+      "reason": "channel_unavailable",
+      "required": [
+        "ast"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "errinfo"
+      ]
+    },
+    {
+      "rule": "unused-variable",
+      "reason": "channel_unavailable",
+      "required": [
+        "ast"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "errinfo"
+      ]
+    },
+    {
+      "rule": "bare-except",
+      "reason": "channel_unavailable",
+      "required": [
+        "ast"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "errinfo"
+      ]
+    },
+    {
+      "rule": "prefer-orjson",
+      "reason": "channel_unavailable",
+      "required": [
+        "ast"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "errinfo"
+      ]
+    },
+    {
+      "rule": "unused-import",
+      "reason": "channel_unavailable",
+      "required": [
+        "ast"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "errinfo"
+      ]
+    }
+  ]
+}

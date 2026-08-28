@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "code-reviewer",
+    "version": "0.1.0"
+  },
+  "generated_at": "2026-08-28T10:29:33+08:00",
+  "scenario": "grading",
+  "file_count": 1,
+  "summary": {
+    "total": 1,
+    "by_severity": {
+      "error": 0,
+      "warning": 1,
+      "info": 0
+    },
+    "by_rule": {
+      "scenario-rule": 1
+    }
+  },
+  "files": [
+    {
+      "path": "code_review_testcases/test_case_10_scenario_rule.py",
+      "parse_status": "ok",
+      "total": 1,
+      "by_severity": {
+        "error": 0,
+        "warning": 1,
+        "info": 0
+      }
+    }
+  ]
+}

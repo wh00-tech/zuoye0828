@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "code-reviewer",
+    "version": "0.1.0"
+  },
+  "generated_at": "2026-08-28T10:29:32+08:00",
+  "scenario": "general",
+  "target": {
+    "path": "code_review_testcases/test_case_05_undefined_variable.py",
+    "language": "python",
+    "total_lines": 18,
+    "sha256": "e818ffc737d2ae4f8f2d919e699e6105f395ce5dc18a4d6fef75a40b8e26f102",
+    "parse_status": "ok",
+    "channels": [
+      "raw",
+      "token",
+      "ast"
+    ]
+  },
+  "summary": {
+    "total": 1,
+    "by_severity": {
+      "error": 1,
+      "warning": 0,
+      "info": 0
+    },
+    "by_rule": {
+      "undefined-variable": 1
+    }
+  },
+  "issues": [
+    {
+      "rule": "undefined-variable",
+      "category": "逻辑",
+      "severity": "error",
+      "line": 11,
+      "column": 35,
+      "end_line": 11,
+      "end_column": 43,
+      "symbol": "tax_rate",
+      "message": "引用了未定义的变量 `tax_rate`",
+      "suggestion": "检查 `tax_rate` 是否拼写错误；若为预期变量，请在使用前完成赋值、作为函数参数传入或正确导入",
+      "snippet": "    total = subtotal - discount + tax_rate  # 第10行",
+      "detector": "ast",
+      "confidence": "high"
+    }
+  ],
+  "tool_errors": [],
+  "skipped_rules": [
+    {
+      "rule": "unbalanced-bracket",
+      "reason": "channel_unavailable",
+      "required": [
+        "errinfo"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "ast"
+      ]
+    },
+    {
+      "rule": "syntax-error",
+      "reason": "channel_unavailable",
+      "required": [
+        "errinfo"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "ast"
+      ]
+    }
+  ]
+}

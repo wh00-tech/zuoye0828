@@ -1,0 +1,5 @@
+2026-08-28 10:28:40,977 INFO    code_reviewer.engine.parser: code_review_testcases\test_case_03_assign_in_condition.py AST 解析失败(generic) 第 11 行: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+2026-08-28 10:28:40,984 INFO    code_reviewer.engine.parser: code_review_testcases\test_case_08_unbalanced_bracket.py AST 解析失败(fstring_brace) 第 8 行: f-string: expecting '}'
+2026-08-28 10:28:40,984 INFO    code_reviewer.engine.parser: code_review_testcases\test_case_08_unbalanced_bracket.py 词法分析失败: ("f-string: expecting '}'", (8, 34))
+2026-08-28 10:29:31,982 INFO    code_reviewer.engine.parser: code_review_testcases\test_case_03_assign_in_condition.py AST 解析失败(generic) 第 11 行: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+2026-08-28 10:29:32,003 INFO    code_reviewer.engine.parser: code_review_testcases\test_case_08_unbalanced_bracket.py AST 解析失败(fstring_brace) 第 8 行: f-string: expecting '}'

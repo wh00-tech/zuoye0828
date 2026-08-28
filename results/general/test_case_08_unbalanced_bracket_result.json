@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "code-reviewer",
+    "version": "0.1.0"
+  },
+  "generated_at": "2026-08-28T10:29:32+08:00",
+  "scenario": "general",
+  "target": {
+    "path": "code_review_testcases/test_case_08_unbalanced_bracket.py",
+    "language": "python",
+    "total_lines": 12,
+    "sha256": "ba3636bd81d027a2b855f33a53764b26f0f4bbb84334ba9f1f9b624e36a1eab1",
+    "parse_status": "syntax_error",
+    "channels": [
+      "raw",
+      "token",
+      "errinfo"
+    ]
+  },
+  "summary": {
+    "total": 1,
+    "by_severity": {
+      "error": 1,
+      "warning": 0,
+      "info": 0
+    },
+    "by_rule": {
+      "unbalanced-bracket": 1
+    }
+  },
+  "issues": [
+    {
+      "rule": "unbalanced-bracket",
+      "category": "语法严重错误",
+      "severity": "error",
+      "line": 8,
+      "column": 37,
+      "end_line": null,
+      "end_column": null,
+      "symbol": null,
+      "message": "括号不匹配，缺少闭合的 `}`",
+      "suggestion": "补齐 f-string 占位符的闭合花括号 `}`，例如 `f\"{name}\"`",
+      "snippet": "    message = f\"用户 {name} 年龄 {age\"  # 第8行：缺少闭合的 }",
+      "detector": "parse-error",
+      "confidence": "high"
+    }
+  ],
+  "tool_errors": [],
+  "skipped_rules": [
+    {
+      "rule": "undefined-variable",
+      "reason": "channel_unavailable",
+      "required": [
+        "ast"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "errinfo"
+      ]
+    },
+    {
+      "rule": "unused-variable",
+      "reason": "channel_unavailable",
+      "required": [
+        "ast"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "errinfo"
+      ]
+    },
+    {
+      "rule": "bare-except",
+      "reason": "channel_unavailable",
+      "required": [
+        "ast"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "errinfo"
+      ]
+    },
+    {
+      "rule": "prefer-orjson",
+      "reason": "channel_unavailable",
+      "required": [
+        "ast"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "errinfo"
+      ]
+    },
+    {
+      "rule": "unused-import",
+      "reason": "channel_unavailable",
+      "required": [
+        "ast"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "errinfo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "code-reviewer",
+    "version": "0.1.0"
+  },
+  "generated_at": "2026-08-28T10:29:32+08:00",
+  "scenario": "general",
+  "target": {
+    "path": "code_review_testcases/test_case_01_correct.py",
+    "language": "python",
+    "total_lines": 36,
+    "sha256": "2cd1b2bcf88641a1d0ced802578bb68ce2ff4bafdc832d4126e218f3e2aa6d92",
+    "parse_status": "ok",
+    "channels": [
+      "raw",
+      "token",
+      "ast"
+    ]
+  },
+  "summary": {
+    "total": 0,
+    "by_severity": {
+      "error": 0,
+      "warning": 0,
+      "info": 0
+    },
+    "by_rule": {}
+  },
+  "issues": [],
+  "tool_errors": [],
+  "skipped_rules": [
+    {
+      "rule": "unbalanced-bracket",
+      "reason": "channel_unavailable",
+      "required": [
+        "errinfo"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "ast"
+      ]
+    },
+    {
+      "rule": "syntax-error",
+      "reason": "channel_unavailable",
+      "required": [
+        "errinfo"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "ast"
+      ]
+    }
+  ]
+}

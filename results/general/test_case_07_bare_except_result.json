@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "code-reviewer",
+    "version": "0.1.0"
+  },
+  "generated_at": "2026-08-28T10:29:32+08:00",
+  "scenario": "general",
+  "target": {
+    "path": "code_review_testcases/test_case_07_bare_except.py",
+    "language": "python",
+    "total_lines": 19,
+    "sha256": "5ec8548801d9324d79d7b27d04aacbd71d852be1425a8156cc29c74adce8a590",
+    "parse_status": "ok",
+    "channels": [
+      "raw",
+      "token",
+      "ast"
+    ]
+  },
+  "summary": {
+    "total": 1,
+    "by_severity": {
+      "error": 0,
+      "warning": 1,
+      "info": 0
+    },
+    "by_rule": {
+      "bare-except": 1
+    }
+  },
+  "issues": [
+    {
+      "rule": "bare-except",
+      "category": "规范",
+      "severity": "warning",
+      "line": 12,
+      "column": 5,
+      "end_line": 14,
+      "end_column": 20,
+      "symbol": null,
+      "message": "建议指定捕获的异常类型",
+      "suggestion": "改为捕获具体异常，如 `except (IOError, OSError) as e:`；若确需兜底，使用 `except Exception as e:` 并记录日志",
+      "snippet": "    except:  # 第10行：应指定异常类型",
+      "detector": "ast",
+      "confidence": "high"
+    }
+  ],
+  "tool_errors": [],
+  "skipped_rules": [
+    {
+      "rule": "unbalanced-bracket",
+      "reason": "channel_unavailable",
+      "required": [
+        "errinfo"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "ast"
+      ]
+    },
+    {
+      "rule": "syntax-error",
+      "reason": "channel_unavailable",
+      "required": [
+        "errinfo"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "ast"
+      ]
+    }
+  ]
+}

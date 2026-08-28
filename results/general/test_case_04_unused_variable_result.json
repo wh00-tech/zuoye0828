@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "code-reviewer",
+    "version": "0.1.0"
+  },
+  "generated_at": "2026-08-28T10:29:32+08:00",
+  "scenario": "general",
+  "target": {
+    "path": "code_review_testcases/test_case_04_unused_variable.py",
+    "language": "python",
+    "total_lines": 23,
+    "sha256": "7983e5027ce4fe8d4418951b6f8b9614a80d8efb0a731f85ec04c3d3b0ea3baa",
+    "parse_status": "ok",
+    "channels": [
+      "raw",
+      "token",
+      "ast"
+    ]
+  },
+  "summary": {
+    "total": 2,
+    "by_severity": {
+      "error": 0,
+      "warning": 2,
+      "info": 0
+    },
+    "by_rule": {
+      "unused-variable": 2
+    }
+  },
+  "issues": [
+    {
+      "rule": "unused-variable",
+      "category": "规范",
+      "severity": "warning",
+      "line": 9,
+      "column": 5,
+      "end_line": null,
+      "end_column": null,
+      "symbol": "temp_value",
+      "message": "变量 `temp_value` 声明后未被使用",
+      "suggestion": "删除冗余的 `temp_value`；若为占位或后续待用，可改名为 `_temp_value` 以示意图",
+      "snippet": "    temp_value = 0  # 第8行：声明后未使用",
+      "detector": "ast",
+      "confidence": "high"
+    },
+    {
+      "rule": "unused-variable",
+      "category": "规范",
+      "severity": "warning",
+      "line": 16,
+      "column": 5,
+      "end_line": null,
+      "end_column": null,
+      "symbol": "final_count",
+      "message": "变量 `final_count` 声明后未被使用",
+      "suggestion": "删除冗余的 `final_count`；若为占位或后续待用，可改名为 `_final_count` 以示意图",
+      "snippet": "    final_count = len(result)",
+      "detector": "ast",
+      "confidence": "high"
+    }
+  ],
+  "tool_errors": [],
+  "skipped_rules": [
+    {
+      "rule": "unbalanced-bracket",
+      "reason": "channel_unavailable",
+      "required": [
+        "errinfo"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "ast"
+      ]
+    },
+    {
+      "rule": "syntax-error",
+      "reason": "channel_unavailable",
+      "required": [
+        "errinfo"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "ast"
+      ]
+    }
+  ]
+}

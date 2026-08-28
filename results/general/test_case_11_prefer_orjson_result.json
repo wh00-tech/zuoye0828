@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "code-reviewer",
+    "version": "0.1.0"
+  },
+  "generated_at": "2026-08-28T10:29:32+08:00",
+  "scenario": "general",
+  "target": {
+    "path": "code_review_testcases/test_case_11_prefer_orjson.py",
+    "language": "python",
+    "total_lines": 20,
+    "sha256": "3ef9daa9c9963b492b24405775f9ef1c1299be212393e621a540947a5fcf7dde",
+    "parse_status": "ok",
+    "channels": [
+      "raw",
+      "token",
+      "ast"
+    ]
+  },
+  "summary": {
+    "total": 3,
+    "by_severity": {
+      "error": 0,
+      "warning": 3,
+      "info": 0
+    },
+    "by_rule": {
+      "prefer-orjson": 3
+    }
+  },
+  "issues": [
+    {
+      "rule": "prefer-orjson",
+      "category": "性能",
+      "severity": "warning",
+      "line": 6,
+      "column": 1,
+      "end_line": 6,
+      "end_column": 12,
+      "symbol": "json",
+      "message": "建议使用高性能的 orjson 替代标准库 json（import json）",
+      "suggestion": "改为 `import orjson`，并按下方各调用点调整 API",
+      "snippet": "import json  # 第6行：应使用 orjson",
+      "detector": "ast",
+      "confidence": "high"
+    },
+    {
+      "rule": "prefer-orjson",
+      "category": "性能",
+      "severity": "warning",
+      "line": 11,
+      "column": 12,
+      "end_line": 11,
+      "end_column": 22,
+      "symbol": "json.loads",
+      "message": "建议使用 orjson.loads 替代 json.loads",
+      "suggestion": "改为 `orjson.loads(...)`，接受 str 与 bytes，返回值语义一致",
+      "snippet": "    return json.loads(config_str)",
+      "detector": "ast",
+      "confidence": "high"
+    },
+    {
+      "rule": "prefer-orjson",
+      "category": "性能",
+      "severity": "warning",
+      "line": 16,
+      "column": 12,
+      "end_line": 16,
+      "end_column": 22,
+      "symbol": "json.dumps",
+      "message": "建议使用 orjson.dumps 替代 json.dumps",
+      "suggestion": "改为 `orjson.dumps(...)`，注意其返回 `bytes`，如需 str 请追加 `.decode(\"utf-8\")`；orjson 默认输出 UTF-8，`ensure_ascii=False` 无需保留（该参数不支持）",
+      "snippet": "    return json.dumps(data, ensure_ascii=False)",
+      "detector": "ast",
+      "confidence": "high"
+    }
+  ],
+  "tool_errors": [],
+  "skipped_rules": [
+    {
+      "rule": "unbalanced-bracket",
+      "reason": "channel_unavailable",
+      "required": [
+        "errinfo"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "ast"
+      ]
+    },
+    {
+      "rule": "syntax-error",
+      "reason": "channel_unavailable",
+      "required": [
+        "errinfo"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "ast"
+      ]
+    }
+  ]
+}

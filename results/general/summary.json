@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "code-reviewer",
+    "version": "0.1.0"
+  },
+  "generated_at": "2026-08-28T10:29:32+08:00",
+  "scenario": "general",
+  "file_count": 11,
+  "summary": {
+    "total": 15,
+    "by_severity": {
+      "error": 4,
+      "warning": 7,
+      "info": 4
+    },
+    "by_rule": {
+      "assign-in-condition": 1,
+      "bare-except": 1,
+      "prefer-orjson": 3,
+      "unbalanced-bracket": 1,
+      "undefined-variable": 2,
+      "unused-import": 4,
+      "unused-variable": 3
+    }
+  },
+  "files": [
+    {
+      "path": "code_review_testcases/test_case_01_correct.py",
+      "parse_status": "ok",
+      "total": 0,
+      "by_severity": {
+        "error": 0,
+        "warning": 0,
+        "info": 0
+      }
+    },
+    {
+      "path": "code_review_testcases/test_case_02_correct.py",
+      "parse_status": "ok",
+      "total": 0,
+      "by_severity": {
+        "error": 0,
+        "warning": 0,
+        "info": 0
+      }
+    },
+    {
+      "path": "code_review_testcases/test_case_03_assign_in_condition.py",
+      "parse_status": "syntax_error",
+      "total": 1,
+      "by_severity": {
+        "error": 1,
+        "warning": 0,
+        "info": 0
+      }
+    },
+    {
+      "path": "code_review_testcases/test_case_04_unused_variable.py",
+      "parse_status": "ok",
+      "total": 2,
+      "by_severity": {
+        "error": 0,
+        "warning": 2,
+        "info": 0
+      }
+    },
+    {
+      "path": "code_review_testcases/test_case_05_undefined_variable.py",
+      "parse_status": "ok",
+      "total": 1,
+      "by_severity": {
+        "error": 1,
+        "warning": 0,
+        "info": 0
+      }
+    },
+    {
+      "path": "code_review_testcases/test_case_06_unused_import.py",
+      "parse_status": "ok",
+      "total": 2,
+      "by_severity": {
+        "error": 0,
+        "warning": 0,
+        "info": 2
+      }
+    },
+    {
+      "path": "code_review_testcases/test_case_07_bare_except.py",
+      "parse_status": "ok",
+      "total": 1,
+      "by_severity": {
+        "error": 0,
+        "warning": 1,
+        "info": 0
+      }
+    },
+    {
+      "path": "code_review_testcases/test_case_08_unbalanced_bracket.py",
+      "parse_status": "syntax_error",
+      "total": 1,
+      "by_severity": {
+        "error": 1,
+        "warning": 0,
+        "info": 0
+      }
+    },
+    {
+      "path": "code_review_testcases/test_case_09_multiple_issues.py",
+      "parse_status": "ok",
+      "total": 4,
+      "by_severity": {
+        "error": 1,
+        "warning": 1,
+        "info": 2
+      }
+    },
+    {
+      "path": "code_review_testcases/test_case_10_scenario_rule.py",
+      "parse_status": "ok",
+      "total": 0,
+      "by_severity": {
+        "error": 0,
+        "warning": 0,
+        "info": 0
+      }
+    },
+    {
+      "path": "code_review_testcases/test_case_11_prefer_orjson.py",
+      "parse_status": "ok",
+      "total": 3,
+      "by_severity": {
+        "error": 0,
+        "warning": 3,
+        "info": 0
+      }
+    }
+  ]
+}

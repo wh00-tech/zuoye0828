@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "code-reviewer",
+    "version": "0.1.0"
+  },
+  "generated_at": "2026-08-28T10:29:32+08:00",
+  "scenario": "general",
+  "target": {
+    "path": "code_review_testcases/test_case_06_unused_import.py",
+    "language": "python",
+    "total_lines": 16,
+    "sha256": "27811c4c96913180597c72451496649cb60ef659c7ae56b9ae7a070f0fd1b7e2",
+    "parse_status": "ok",
+    "channels": [
+      "raw",
+      "token",
+      "ast"
+    ]
+  },
+  "summary": {
+    "total": 2,
+    "by_severity": {
+      "error": 0,
+      "warning": 0,
+      "info": 2
+    },
+    "by_rule": {
+      "unused-import": 2
+    }
+  },
+  "issues": [
+    {
+      "rule": "unused-import",
+      "category": "规范",
+      "severity": "info",
+      "line": 6,
+      "column": 1,
+      "end_line": null,
+      "end_column": null,
+      "symbol": "os",
+      "message": "导入的 `os` 未被使用",
+      "suggestion": "删除未使用的导入 `os`；若仅用于类型注解，可置于 `if TYPE_CHECKING:` 块内",
+      "snippet": "import os  # 第6行：导入后未使用",
+      "detector": "ast",
+      "confidence": "high"
+    },
+    {
+      "rule": "unused-import",
+      "category": "规范",
+      "severity": "info",
+      "line": 7,
+      "column": 1,
+      "end_line": null,
+      "end_column": null,
+      "symbol": "sys",
+      "message": "导入的 `sys` 未被使用",
+      "suggestion": "删除未使用的导入 `sys`；若仅用于类型注解，可置于 `if TYPE_CHECKING:` 块内",
+      "snippet": "import sys  # 第7行：导入后未使用",
+      "detector": "ast",
+      "confidence": "high"
+    }
+  ],
+  "tool_errors": [],
+  "skipped_rules": [
+    {
+      "rule": "unbalanced-bracket",
+      "reason": "channel_unavailable",
+      "required": [
+        "errinfo"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "ast"
+      ]
+    },
+    {
+      "rule": "syntax-error",
+      "reason": "channel_unavailable",
+      "required": [
+        "errinfo"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "ast"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0",
+  "tool": {
+    "name": "code-reviewer",
+    "version": "0.1.0"
+  },
+  "generated_at": "2026-08-28T10:29:32+08:00",
+  "scenario": "general",
+  "target": {
+    "path": "code_review_testcases/test_case_09_multiple_issues.py",
+    "language": "python",
+    "total_lines": 21,
+    "sha256": "f7800d66edf2b7ec91337155945ed534296c3ea04e9ee6c07983bad86c3e2147",
+    "parse_status": "ok",
+    "channels": [
+      "raw",
+      "token",
+      "ast"
+    ]
+  },
+  "summary": {
+    "total": 4,
+    "by_severity": {
+      "error": 1,
+      "warning": 1,
+      "info": 2
+    },
+    "by_rule": {
+      "undefined-variable": 1,
+      "unused-import": 2,
+      "unused-variable": 1
+    }
+  },
+  "issues": [
+    {
+      "rule": "unused-import",
+      "category": "规范",
+      "severity": "info",
+      "line": 8,
+      "column": 1,
+      "end_line": null,
+      "end_column": null,
+      "symbol": "math",
+      "message": "导入的 `math` 未被使用",
+      "suggestion": "删除未使用的导入 `math`；若仅用于类型注解，可置于 `if TYPE_CHECKING:` 块内",
+      "snippet": "import math",
+      "detector": "ast",
+      "confidence": "high",
+      "baseline_gap": true
+    },
+    {
+      "rule": "unused-import",
+      "category": "规范",
+      "severity": "info",
+      "line": 9,
+      "column": 1,
+      "end_line": null,
+      "end_column": null,
+      "symbol": "random",
+      "message": "导入的 `random` 未被使用",
+      "suggestion": "删除未使用的导入 `random`；若仅用于类型注解，可置于 `if TYPE_CHECKING:` 块内",
+      "snippet": "import random  # 第7行：未使用",
+      "detector": "ast",
+      "confidence": "high"
+    },
+    {
+      "rule": "unused-variable",
+      "category": "规范",
+      "severity": "warning",
+      "line": 13,
+      "column": 5,
+      "end_line": null,
+      "end_column": null,
+      "symbol": "temp",
+      "message": "变量 `temp` 声明后未被使用",
+      "suggestion": "删除冗余的 `temp`；若为占位或后续待用，可改名为 `_temp` 以示意图",
+      "snippet": "    temp = x + y  # 第11行：声明后未使用",
+      "detector": "ast",
+      "confidence": "high"
+    },
+    {
+      "rule": "undefined-variable",
+      "category": "逻辑",
+      "severity": "error",
+      "line": 16,
+      "column": 22,
+      "end_line": 16,
+      "end_column": 33,
+      "symbol": "unknown_var",
+      "message": "引用了未定义的变量 `unknown_var`",
+      "suggestion": "检查 `unknown_var` 是否拼写错误；若为预期变量，请在使用前完成赋值、作为函数参数传入或正确导入",
+      "snippet": "    result = x * y + unknown_var  # 第16行",
+      "detector": "ast",
+      "confidence": "high"
+    }
+  ],
+  "tool_errors": [],
+  "skipped_rules": [
+    {
+      "rule": "unbalanced-bracket",
+      "reason": "channel_unavailable",
+      "required": [
+        "errinfo"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "ast"
+      ]
+    },
+    {
+      "rule": "syntax-error",
+      "reason": "channel_unavailable",
+      "required": [
+        "errinfo"
+      ],
+      "available": [
+        "raw",
+        "token",
+        "ast"
+      ]
+    }
+  ]
+}
