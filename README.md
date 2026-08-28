@@ -381,7 +381,7 @@ rules:
 
 ## 许可与作者
 
-- 作者：Claude (Anthropic)
-- 协作：Claude Code (2026-08-27)
-- 许可：MIT
+- 作者：haowang118
+- 协作：Claude Code
+- 许可：无
 - 作业：2026 校招-教育群 AI 提效-代码评审工具研发小作业
